@@ -1,0 +1,19 @@
+# This Week in Skills
+
+![This Week in Skills — useful agent skills and practical workflows, every Wednesday](assets/banner.png)
+
+**This Week in Skills** is a weekly newsletter about useful agent skills and the workflows they make possible. Delivered every Wednesday.
+
+Each issue brings together **This Week’s Picks**, a closer look at the **Skill of the Week**, and **More Skills**: a compact collection of links worth exploring. Recommendations rotate across issues to keep the selection fresh.
+
+[Subscribe on Substack](https://thisweekinskills.substack.com/) to get the next edition in your inbox.
+
+## Suggest content
+
+Found a useful skill, a meaningful update, or a practical workflow?
+
+[Submit a suggestion](https://github.com/z08-studio/this-week-in-skills/issues/new?template=content-suggestion.yml) with the original source and a short explanation of why it helps.
+
+Part of **This Week In Newsletters**, maintained by **z08 Studio**.
+
+Also read: [This Week in AI](https://thatweekinai.substack.com/) · [This Week in Obsidian](https://thisweekinobsidian.substack.com/) · [This Week in Crypto](https://thatweekincrypto.substack.com/) · [This Week in HN](https://thisweekinhn.substack.com/).
