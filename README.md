@@ -8,6 +8,10 @@ Each issue opens with an editor-chosen **Skill of the Week**. **This Week’s Pi
 
 [Subscribe on Substack](https://thisweekinskills.substack.com/) to get the next edition in your inbox.
 
+## Published issues
+
+- [#01 — November 4, 2026](archive/2026/2026-11-04-issue-01.md) · [Read on Substack](https://thisweekinskills.substack.com/p/this-week-in-skills-01)
+
 ## Suggest content
 
 Found a useful skill, a meaningful update, or a practical workflow?

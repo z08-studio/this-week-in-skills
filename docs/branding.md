@@ -7,4 +7,4 @@ The approved raspberry folded S avatar was generated with the built-in imagegen 
 - `assets/banner.png`: raster rendering of that masthead for GitHub.
 - Palette: raspberry, pale pink, dark evergreen and warm ivory. The masthead states the Wednesday schedule.
 
-Per-issue covers live in the private generator and use a separate typographic system with the same raspberry identity. Cover files are unpublished assets, not proof of an edition's publication.
+Per-issue covers use the approved **F1 + P2** family system: a small Space Grotesk SemiBold publication title above a large Light issue number, deep indigo text and softly diffused coral, cyan and blush fields. Production files live in the private generator. Confirmed published covers are preserved beside their issue under `archive/YYYY/assets/`; the [first published cover](../archive/2026/assets/2026-11-04-issue-01-cover.png) matches the Substack image exactly. Generated cover samples alone do not establish publication.
