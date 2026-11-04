@@ -7,7 +7,7 @@ This public MIT repository owns publication branding, local draft tools and the 
 Publish manually every Wednesday on [Substack](https://thisweekinskills.substack.com/). The generator covers Asia/Shanghai `[previous Wednesday 00:00, issue Wednesday 00:00)`.
 
 1. Run `pnpm newsletter --issue-date YYYY-MM-DD` in the generator after the Wednesday cutoff. Review `output/final/draft.md`, `output/final/description.txt`, coverage and source evidence.
-2. Check the five Picks, the single Skill of the Week and the More Skills links. Directory popularity is a discovery signal; source review does not establish that a skill was tested or is safe to execute.
+2. Review the 20 Picks and 25 More Skills links. Choose the Skill of the Week from Picks and use the generator’s `skill-of-the-week` skill for a 25–45-word problem-first blurb before publication. The chosen skill remains in Picks and counts once in metadata. Directory popularity is a discovery signal; source review does not establish that a skill was tested or is safe to execute.
 3. Run `./scripts/newsletter.sh new [YYYY-MM-DD]` here to create an empty ignored draft. Copy the reviewed output into it, including the final hidden `skills-edition` comment. Review the issue cover separately.
 4. Publish manually. Only after publication is confirmed, and when explicitly requested, run `./scripts/newsletter.sh archive YYYY-MM-DD-issue-NN.md` and commit the published edition.
 
