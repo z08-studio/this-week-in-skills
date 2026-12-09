@@ -4,7 +4,7 @@
 
 **This Week in Skills** is a weekly newsletter about useful agent skills and the workflows they make possible. Delivered every Wednesday.
 
-Each issue opens with an editor-chosen **Skill of the Week**, followed by 45 recommendations across six topical sections. Recommendations rotate across issues to keep the selection fresh.
+Each issue includes 45 recommendations across six topics. Recommendations rotate across issues to keep the selection fresh.
 
 [Subscribe on Substack](https://thisweekinskills.substack.com/) to get the next edition in your inbox.
 
