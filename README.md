@@ -8,13 +8,6 @@ Each issue includes 45 recommendations across six topics. Recommendations rotate
 
 [Subscribe on Substack](https://thisweekinskills.substack.com/) to get the next edition in your inbox.
 
-## Published issues
-
-- [#06 — December 9, 2026](archive/2026/2026-12-09-issue-06.md) · [Read on Substack](https://thisweekinskills.substack.com/p/this-week-in-skills-06)
-- [#05 — December 2, 2026](archive/2026/2026-12-02-issue-05.md) · [Read on Substack](https://thisweekinskills.substack.com/p/this-week-in-skills-05)
-- [#02 — November 11, 2026](archive/2026/2026-11-11-issue-02.md) · [Read on Substack](https://thisweekinskills.substack.com/p/this-week-in-skills-02)
-- [#01 — November 4, 2026](archive/2026/2026-11-04-issue-01.md) · [Read on Substack](https://thisweekinskills.substack.com/p/this-week-in-skills-01)
-
 ## Suggest content
 
 Found a useful skill, a meaningful update, or a practical workflow?
